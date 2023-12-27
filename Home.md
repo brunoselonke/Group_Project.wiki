@@ -1,6 +1,6 @@
 # Requirements
 
-## Done
+## Done (60 Marks done) 
 
 * Task 1 - Generate the basic board for your application. It should display a full go board of size 7. _15 Marks_
 * Task 3 - Implement placement of stones using mouse clicks. _10 Marks_
@@ -11,13 +11,15 @@
 
 ***
 
-## To be implemented
+## To be implemented ( 65 marks left)
 
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
 * Task 8 - Implement winner detection, the game should then end immediately with an appropriate notification. Two passes _10 marks_
 
-* Task 9 - UI Design description (documentation using template provided _10 marks_
+* Task 10.1 - UI Design description (documentation using template provided) _10 marks_
+
+* Task 10.2 - Comment code, all the code _10 marks_
 
 * Task 11 - The ability to undo / redo moves _15 marks_
 
