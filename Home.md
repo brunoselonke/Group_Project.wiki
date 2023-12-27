@@ -26,7 +26,7 @@
 
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
-* Task 8 - Implement winner detection, the game should then end immediately with an appropriate notification. Two passes _10 marks_
+* Task 8 - Implement winner detection, the game should then end immediately with an appropriate notification. Two passes _10 marks_ (Bruno working on it)
 
 * Task 10.1 - UI Design description (documentation using template provided) _10 marks_
 
