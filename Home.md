@@ -1,6 +1,6 @@
 # Requirements
 
-## Done (60 Marks done) 
+## Done (60 Marks) 
 
 * Task 1 - Generate the basic board for your application. It should display a full go board of size 7. _15 Marks_
 * Task 3 - Implement placement of stones using mouse clicks. _10 Marks_
@@ -25,7 +25,7 @@
 
 ***
 
-## To be implemented ( 55 marks left)
+## To be implemented (55 marks)
 
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
