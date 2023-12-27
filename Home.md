@@ -10,7 +10,7 @@
 * Task 9 - Other additional feature of your choice with similar complexity. Sounds were implemented. _15 Marks_
 
 ***
-## On going 
+## On going (30 Marks)
 
 * Task 2 -  Add code and menus / buttons / labels to your application to: 
 1. Show how to play your game including rules. (Apollo working on it)
@@ -25,7 +25,7 @@
 
 ***
 
-## To be implemented ( 85 marks left)
+## To be implemented ( 55 marks left)
 
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
