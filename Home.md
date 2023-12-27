@@ -11,7 +11,15 @@
 
 ***
 
-## To be implemented ( 65 marks left)
+## To be implemented ( 85 marks left)
+
+* Task 2 - Add code and menus / buttons / labels to your application to: _20 marks_
+1. Show how to play your game including rules.
+2. Show how many prisoners each players has taken
+3. Show how much territory is controlled by a player
+4. Show whose turn it is
+5. Allow player to pass
+6. Allow the game to be reset
 
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
