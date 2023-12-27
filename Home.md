@@ -14,10 +14,10 @@
 ## To be implemented ( 85 marks left)
 
 * Task 2 - Add code and menus / buttons / labels to your application to: _20 marks_
-1. Show how to play your game including rules.
-2. Show how many prisoners each players has taken
+1. Show how to play your game including rules. (Apollo working on it)
+2. Show how many prisoners each players has taken (Apollo working on it)
 3. Show how much territory is controlled by a player
-4. Show whose turn it is
+4. Show whose turn it is (Apollo working on it)
 5. Allow player to pass (Bruno Working on it) 
 6. Allow the game to be reset (Bruno Working on it) 
 
