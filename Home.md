@@ -18,8 +18,8 @@
 2. Show how many prisoners each players has taken
 3. Show how much territory is controlled by a player
 4. Show whose turn it is
-5. Allow player to pass
-6. Allow the game to be reset
+5. Allow player to pass (Bruno Working on it) 
+6. Allow the game to be reset (Bruno Working on it) 
 
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
