@@ -9,6 +9,10 @@
 * Task 7 - Implement capture of stones - multiple stones _5 Marks_
 * Task 9 - Other additional feature of your choice with similar complexity. Sounds were implemented. _15 Marks_
 
+* Task 2 -  Add code and menus / buttons / labels to your application to: (partially done) 
+5. Allow player to pass
+6. Allow the game to be reset
+
 ***
 
 ## To be implemented ( 85 marks left)
@@ -18,8 +22,7 @@
 2. Show how many prisoners each players has taken (Apollo working on it)
 3. Show how much territory is controlled by a player
 4. Show whose turn it is (Apollo working on it)
-5. Allow player to pass (Bruno Working on it) 
-6. Allow the game to be reset (Bruno Working on it) 
+
 
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
