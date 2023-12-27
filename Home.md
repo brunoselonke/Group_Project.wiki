@@ -13,9 +13,21 @@
 
 ## To be implemented
 
-Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
+* Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
 
-Task 8 - Implement winner detection, the game should then end immediately with an appropriate notification. Two passes _10 marks_
+* Task 8 - Implement winner detection, the game should then end immediately with an appropriate notification. Two passes _10 marks_
+
+* Task 9 - UI Design description (documentation using template provided _10 marks_
+
+* Task 11 - The ability to undo / redo moves _15 marks_
+
+* Task 12 - Animation of pieces (e.g. pieces grows / spins / flashes ) under the following circumstances
+1. A piece is placed on the board
+2. Pieces are captured
+3. A winner is determined 
+_10 marks_
+
+
 
 
 
