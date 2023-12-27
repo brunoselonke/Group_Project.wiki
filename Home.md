@@ -13,6 +13,11 @@
 5. Allow player to pass
 6. Allow the game to be reset
 
+
+***
+## On going 
+
+
 ***
 
 ## To be implemented ( 85 marks left)
@@ -40,8 +45,3 @@
 3. A winner is determined 
 _10 marks_
 
-
-
-
-
-***
