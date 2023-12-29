@@ -12,6 +12,8 @@
 ***
 ## On going (30 Marks)
 
+* Task 5 - Implement placement of stones in valid locations only (KO Rule) (Eddie Working on it) _10 marks_
+
 * Task 2 -  Add code and menus / buttons / labels to your application to: 
 1. Show how to play your game including rules. (Apollo working on it)
 2. Show how many prisoners each players has taken (Apollo working on it)
@@ -27,7 +29,7 @@
 
 ## To be implemented (55 marks)
 
-* Task 5 - Implement placement of stones in valid locations only (KO Rule) _10 marks_
+
 
 * Task 10.1 - UI Design description (documentation using template provided) _10 marks_
 
