@@ -15,12 +15,12 @@
 * Task 5 - Implement placement of stones in valid locations only (KO Rule) (Eddie Working on it) _10 marks_
 
 * Task 2 -  Add code and menus / buttons / labels to your application to: 
-1. Show how to play your game including rules. (Apollo working on it)
-2. Show how many prisoners each players has taken (Apollo working on it)
+1. Show how to play your game including rules. (done) ✅
+2. Show how many prisoners each players has taken (done) ✅
 3. Show how much territory is controlled by a player
-4. Show whose turn it is (Apollo working on it)
-5. Allow player to pass (done)
-6. Allow the game to be reset (done)
+4. Show whose turn it is (done) ✅
+5. Allow player to pass (done) ✅
+6. Allow the game to be reset (done) ✅
 
 * Task 8 - Implement winner detection, the game should then end immediately with an appropriate notification. Two passes _10 marks_ (Bruno working on it)
 
